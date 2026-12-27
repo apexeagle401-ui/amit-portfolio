@@ -1,0 +1,382 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080812;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #0c0c18;
+}
+
+.logo {
+    font-size: 28px;
+    color: white;
+}
+
+.logo span {
+    color: #00ffff;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #00ffff;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background:
+        radial-gradient(circle at 80% 50%,
+        #24104b 0%, #080812 55%);
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.welcome {
+    color: #00ffff;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #00ffff;
+    text-shadow: 0 0 20px #00ffff;
+}
+
+.hero h2 {
+    color: #b56bff;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #bbbbcc;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+/* Buttons */
+
+.buttons {
+    margin-top: 35px;
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    padding: 14px 25px;
+    background: #00ffff;
+    color: #080812;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    box-shadow: 0 0 25px #00ffff;
+    transform: translateY(-4px);
+}
+
+.secondary {
+    background: transparent;
+    color: #00ffff;
+    border: 1px solid #00ffff;
+}
+.hero {
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-image img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #00ffff;
+    box-shadow: 0 0 25px #00ffff;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        box-shadow: 0 0 10px #00ffff;
+    }
+
+    to {
+        box-shadow: 0 0 35px #a855f7;
+    }
+}
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero-image img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+.projects {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.projects h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.projects h2 span {
+    color: #00ffff;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: #151525;
+    padding: 35px 25px;
+    border: 1px solid #a855f7;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project-card h3 {
+    color: #00ffff;
+    margin-bottom: 20px;
+}
+
+.project-card p {
+    color: #bbbbcc;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #a855f7;
+}
+
+.project-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    color: #00ffff;
+    border: 1px solid #00ffff;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.project-btn:hover {
+    background: #00ffff;
+    color: black;
+}
+
+@media (max-width: 768px) {
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+}
+.contact {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.contact h2 span {
+    color: #00ffff;
+}
+
+.contact-text {
+    color: #bbbbcc;
+    margin-bottom: 35px;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    background: #151525;
+    color: white;
+    border: 1px solid #00ffff;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    padding: 15px;
+    background: #00ffff;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    box-shadow: 0 0 20px #00ffff;
+}
+footer {
+    background: #0c0c18;
+    text-align: center;
+    padding: 25px;
+    color: #bbbbcc;
+    line-height: 2;
+}
+html {
+    scroll-behavior: smooth;
+}
+.typing-text {
+    color: #00f7ff;
+    font-size: 22px;
+    font-weight: bold;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #00f7ff;
+    width: 0;
+    animation: typing 4s steps(20) forwards,
+               blink 0.7s infinite;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 270px;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+}
+@media (max-width: 768px) {
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
